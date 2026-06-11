@@ -1,0 +1,15 @@
+.select-control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.select-control label {
+  font-size: 13px;
+}
+
+.select-control select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}

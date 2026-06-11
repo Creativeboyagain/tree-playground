@@ -1,0 +1,15 @@
+.slider-control {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.slider-control input {
+  width: 100%;
+}
